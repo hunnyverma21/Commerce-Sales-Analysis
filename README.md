@@ -1,13 +1,13 @@
 # E-Commerce Sales Analysis
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyzes an e-commerce sales dataset using Python, Pandas,
 NumPy, and Matplotlib. The goal is to clean raw sales data, perform
 exploratory data analysis, calculate important business metrics,
 visualize sales patterns, and extract useful business insights.
 
-## 🎯 Objectives
+##  Objectives
 
 -   Load and understand e-commerce sales data
 -   Clean and prepare the dataset
@@ -18,7 +18,7 @@ visualize sales patterns, and extract useful business insights.
 -   Create meaningful data visualizations
 -   Generate business insights from the analysis
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 -   Python
 -   Pandas
@@ -26,7 +26,7 @@ visualize sales patterns, and extract useful business insights.
 -   Matplotlib
 -   Jupyter Notebook
 
-## 📂 Project Structure
+##  Project Structure
 
 ``` text
 Ecommerce_Sales_Analysis/
@@ -45,7 +45,7 @@ Ecommerce_Sales_Analysis/
 └── requirements.txt
 ```
 
-## 📊 Dataset
+##  Dataset
 
 The dataset contains 1,000 e-commerce orders with 12 original columns.
 
@@ -73,7 +73,7 @@ During analysis, additional columns were created:
 -   `Year`
 -   `Gross_Sales`
 
-## 🔄 Analysis Workflow
+##  Analysis Workflow
 
 ``` text
 Raw Data
@@ -95,7 +95,7 @@ Data Visualization
 Business Insights
 ```
 
-## 🧹 Data Cleaning
+##  Data Cleaning
 
 The following steps were performed:
 
@@ -108,7 +108,7 @@ The following steps were performed:
 -   Removed duplicate rows where necessary
 -   Created additional analytical columns
 
-## 📈 Key Analysis
+##  Key Analysis
 
 The project calculates:
 
@@ -125,7 +125,7 @@ The project calculates:
 -   Sales by Payment Method
 -   Monthly Sales
 
-## 📊 Visualizations
+##  Visualizations
 
 The project includes:
 
@@ -136,7 +136,7 @@ The project includes:
 5.  Payment Method Distribution
 6.  Category-wise Sales Distribution
 
-## 💡 Business Insights
+##  Business Insights
 
 The analysis is used to identify:
 
@@ -149,7 +149,7 @@ The analysis is used to identify:
 -   Customer purchasing patterns
 -   Impact of discounts on sales
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### 1. Install required libraries
 
@@ -177,7 +177,7 @@ Make sure the raw CSV is located at:
 data/raw/ecommerce_sales_raw.csv
 ```
 
-## 📌 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I practiced:
 
@@ -193,13 +193,13 @@ Through this project, I practiced:
 -   Matplotlib visualization
 -   Business-oriented data interpretation
 
-## 👨‍💻 Author
+##  Author
 
 **Hunny**
 
 B.Tech Computer Science (AI/ML) Student
 
-## ⭐ Conclusion
+##  Conclusion
 
 This project demonstrates an end-to-end Python data analysis workflow,
 starting from raw e-commerce data and progressing through cleaning,
